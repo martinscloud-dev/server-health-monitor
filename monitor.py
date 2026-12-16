@@ -10,3 +10,5 @@ print(f"Disk: {disk}%")
 
 if disk > 90:
     print("Warning: disk almost full!")
+if memory > 80:
+    print("Warning: memory usage is high!")
